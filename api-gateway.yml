@@ -1,0 +1,10 @@
+spring:
+  cloud:
+    gateway:
+      server:
+        webflux:
+          routes:
+            - id: meteo-service
+              uri: lb://meteo-service
+              predicates:
+                - Path=/stations/**
