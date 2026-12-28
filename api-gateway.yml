@@ -8,3 +8,7 @@ spring:
               uri: lb://meteo-service
               predicates:
                 - Path=/stations/**
+            - id: arrosage-service
+              uri: lb://arrosage-service
+              predicates:
+                - Path=/programmes/**
