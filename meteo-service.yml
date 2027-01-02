@@ -2,7 +2,7 @@ server:
   port: 8081
 spring:
   datasource:
-    url: jdbc:postgresql://localhost:5434/meteo_db
+    url: "${METEO_DB_URL:jdbc:postgresql://localhost:5434/meteo_db}"
     username: irrigation
     password: ${DB_PASSWORD}
   rabbitmq:
